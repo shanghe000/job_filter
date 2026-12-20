@@ -80,4 +80,4 @@ python scripts/make_example.py
 
 ## 许可证
 
-[MIT License](LICENSE) © shanghe000。欢迎使用、修改和贡献；分发时请保留许可声明。
+[MITNC-1.0](LICENSE) © shanghe000。欢迎贡献。使用和分发须遵守第 2 条的限制，并按第 1 条保留声明。
