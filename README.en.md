@@ -48,4 +48,4 @@ python scripts/make_example.py
 
 ## License
 
-[MIT](LICENSE) © shanghe000. Contributions are welcome.
+[MITNC-1.0](LICENSE) © shanghe000. Contributions are welcome. See Section 1 for notice requirements and Section 2 for exclusions.
